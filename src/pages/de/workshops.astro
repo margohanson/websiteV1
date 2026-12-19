@@ -1,126 +1,167 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHeader from "../../components/Sections/PageHeader.astro";
-import { Carousel } from 'webcoreui/astro'
 ---
-
 <BaseLayout
-  title="Workshops | Ariane Mader"
-  seoTitle="Workshops für Universitäten & Organisationen | Ariane Mader"
-  description="Interaktive Workshops zu Prokrastination, Stress, Gewohnheiten, Inklusion, Kommunikation und Teamdynamik für Universitäten und Organisationen."
+  title="Vorträge & Workshops | Ariane Mader"
+  seoTitle="Vorträge & Workshops für Universitäten und Organisationen | Ariane Mader"
+  description="Vorträge und interaktive Workshops zu Selbstorganisation, Neurodiversität, Stress, Gewohnheiten, kreativer Problemlösung und Zusammenarbeit. Individuell für Universitäten und Organisationen."
   canonicalUrl="https://www.arianemader.com/de/workshops"
   lang="de"
   alternateEn="https://www.arianemader.com/workshops"
   alternateDe="https://www.arianemader.com/de/workshops"
   xDefault="https://www.arianemader.com/workshops"
 >
-  <PageHeader 
-    title="Workshops" 
-    subtitle="Individuell zugeschnitten auf eure Organisation oder Gruppe"
-    backgroundImage="/uploads/workshops-header.jpg"
-    overlayOpacity={0.35}
-  />
-  
-  <section class="py-12 pb-12 bg-gray-50">
+  <PageHeader title="Vorträge & Workshops" subtitle="Für Universitäten, Organisationen & Teams" backgroundImage="/uploads/workshops-header.jpg" overlayOpacity={0.35} />
+
+  <!-- Introduction -->
+  <section class="py-12 bg-gray-50">
     <div class="container">
-      <div class="max-w-4xl mx-auto prose prose-lg">
-        <p>
-          Ich konzipiere und begleite Plenarvorträge und interaktive Workshops für Universitäten, Organisationen und Teams.
-        </p>
-        <p>
-          In Workshops verbinde ich verständliche Theorie (Psychoedukation), praktische Reflexion und Übungen, sowie konkrete Tools, die Teilnehmende direkt anwenden können.
-          Es geht nicht nur um Erkenntnisse, sondern um <b>echte Veränderung</b>.
-        </p>
-        <p>
-          Die Workshops werden <b>in Zusammenarbeit entwickelt</b>, damit sie zu eurem Kontext, euren Bedürfnissen und Zielen passen.
-          Je nach Wunsch kann das Format interaktiver oder theorieorientierter sein.
-        </p>
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 items-center">
+          <div class="text-lg leading-relaxed space-y-3">
+            <p>Ich konzipiere und halte Vorträge, gestalte interaktive Workshops und biete Kurzcoachings für Universitäten, Organisationen und Teams an.</p>
+            <p>Dabei verbinde ich meinen Hintergrund in der wissenschaftlichen Forschung mit meiner Coaching-Erfahrung.
+              Ich vermittle Wissen verständlich und praxisnah, arbeite mit konkreten Beispielen und praktischen Methoden für den Alltag und schaffe Raum für Reflexion.</p>
+            <p>Format und Inhalte stimme ich auf eure Zielgruppe, Situation und Ziele ab.</p>
+          </div>
+          <div class="flex justify-center md:justify-end">
+            <img src="/uploads/ariane-speaking.jpg" alt="Vortrag an einem Rednerpult" class="w-48 sm:w-56 md:w-56 lg:w-60 aspect-square object-cover rounded-lg shadow-lg" width="600" height="600" loading="lazy" />
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-<section class="py-12 bg-white">
-  <div class="container">
-    <div class="max-w-5xl mx-auto">
-      
-      <div class="text-center mb-8">
-        <h3 class="blueFont font-[Cambria]">Mögliche Workshop-Themen</h3>
+  <!-- Topics -->
+  <section id="topics" class="py-12 bg-white">
+    <div class="container">
+      <div class="text-center mb-8"><h3 class="blueFont font-[Cambria]">Mögliche Themen</h3></div>
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Persönliche Effektivität</h3>
+          <ul class="green-bullets list-disc pl-5 space-y-3 text-lg leading-relaxed">
+            <li>Prioritäten setzen & planen</li>
+            <li>Vorhaben in die Tat umsetzen</li>
+            <li>Nachhaltige Gewohnheiten & Routinen aufbauen</li>
+            <li>Veränderungen langfristig umsetzen</li>
+            <li>Kreative Problemlösung</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Wohlbefinden & persönliche Entwicklung</h3>
+          <ul class="green-bullets list-disc pl-5 space-y-3 text-lg leading-relaxed">
+            <li>Stress verstehen & besser damit umgehen</li>
+            <li>Perfektionismus & Impostor-Gefühle</li>
+            <li>Werte, Identität & persönliche Orientierung</li>
+            <li>Berufliche Orientierung</li>
+            <li>Mit Ungewissheit umgehen</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-4">Zusammenarbeit</h3>
+          <ul class="green-bullets list-disc pl-5 space-y-3 text-lg leading-relaxed">
+            <li>Neurodiversität & individuelle Unterschiede verstehen</li>
+            <li>Kulturelle Unterschiede überbrücken</li>
+            <li>Konstruktives Feedback & Empathie</li>
+          </ul>
+        </div>
       </div>
-
-      <div class="prose prose-lg max-w-none">
-        <ul class="green-bullets grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-y-4 gap-x-10 [&>li]:my-0">
-          <li>Nachhaltige Veränderungen erfolgreich umsetzen</li>
-          <li>Nachhaltige Gewohnheiten & Routinen entwickeln</li>
-          <li>Prokrastination überwinden</li>
-          <li>Zeitmanagement & Priorisierung</li>
-          <li>Umgang mit Stress & Überforderung</li>
-          <li>Kreative Problemlösung</li>
-          <li>Inklusion & Umgang mit Unterschieden</li>
-          <li>Teamdynamik & -kommunikation</li>
-          <li>Berufliche Orientierung</li>
-        </ul>
+      <div class="w-full px-4 md:px-8 mt-10 text-center">
+        <p class="text-base lg:text-lg leading-relaxed">Das sind einige Themen, zu denen passende Formate entwickeln kann. Habt ihr andere Ideen? Dann lasst uns gerne gemeinsam schauen, was möglich ist.</p>
       </div>
-
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="py-12 bg-gray-50">
-  <div class="container">
-    <div class="text-center mb-8">
-      <h3 class="blueFont font-[Cambria]">So läuft die Zusammenarbeit abs</h3>
+  <!-- Previous events -->
+  <section id="previous-sessions" class="py-12 bg-gray-50">
+    <div class="w-full px-6 md:px-10 lg:px-12">
+      <div class="text-center mb-8"><h3 class="blueFont font-[Cambria]">Bisherige Veranstaltungen</h3></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 items-start">
+        <article class="bg-white p-6 md:p-8 rounded-lg shadow-sm">
+          <p class="text-sm font-semibold text-[#30B28E] mb-3">Interaktive Masterclass</p>
+          <h3 class="text-xl font-semibold text-[#193472] mb-4">Personal Effectiveness: Making Time for What Matters and Making It Happen</h3>
+          <p class="text-gray-700 leading-relaxed">Eine Masterclass über das Setzen von Prioritäten, realistisches Planen und die Umsetzung von Vorsätzen. Die Teilnehmenden reflektierten ihre Prioritäten und lernten praktische Strategien kennen, um ihre Vorhaben Schritt für Schritt umzusetzen.</p>
+          <p class="text-sm text-gray-500 mt-5">Beim Career Day für Research-Master-Alumni des Erasmus MC</p>
+        </article>
+        <article class="bg-white p-6 md:p-8 rounded-lg shadow-sm">
+          <p class="text-sm font-semibold text-[#30B28E] mb-3">Plenarvortrag</p>
+          <h3 class="text-xl font-semibold text-[#193472] mb-4">Exploring Our Minds: Across Neurodiversity and Stress</h3>
+          <p class="text-gray-700 leading-relaxed">Eine Einführung in Neurodiversität und unterschiedliche Denk- und Arbeitsweisen, sowie in die Auswirkungen von Stress und Möglichkeiten, damit umzugehen. Der Vortrag verband neue Perspektiven, interaktive Elemente und praktische Anregungen für den Alltag.</p>
+          <div class="mt-5"><img src="/uploads/neurodiversity-talk.jpg" alt="Vortrag über Neurodiversität und Stress vor einem Publikum" class="w-full h-auto rounded-lg" width="1600" height="900" loading="lazy" /></div>
+          <p class="text-sm text-gray-500 mt-5">Bei einer Klausurtagung des Center for Molecular Medicine am UMC Utrecht</p>
+        </article>
+        <article class="bg-white p-6 md:p-8 rounded-lg shadow-sm">
+          <p class="text-sm font-semibold text-[#30B28E] mb-3">Kurzcoaching</p>
+          <h3 class="text-xl font-semibold text-[#193472] mb-4">Speed Coaching</h3>
+          <p class="text-gray-700 leading-relaxed">Kurze Einzelgespräche, in denen Teilnehmende persönliche oder berufliche Fragen beleuchten und mögliche nächste Schritte entwickeln konnten.</p>
+          <p class="text-sm text-gray-500 mt-5">Im Rahmen der Postdoc Appreciation Week des Amsterdam UMC</p>
+        </article>
+      </div>
     </div>
+  </section>
 
-    <div class="max-w-3xl mx-auto prose prose-lg prose-p:my-3">
-      <ol class="list-decimal ml-6 space-y-4 green-numbers">
-        <li>
-          <strong>Erstegespräch</strong><br />
-          Nachdem ihr euch gemeldet habt, vereinbaren wir ein erstes Gespräch. Dabei klären wir Ziele, Kontext und eure Bedürfnisse.
-        </li>
-        <li>
-          <strong>Vorschlag</strong><br />
-          Auf Basis unseres Gesprächs erstelle ich einen maßgeschneiderten Vorschlag inklusive Preiseinschätzung.
-        </li>
-        <li>
-          <strong>Vorbereitung</strong><br />
-          Nach der Entscheidung für eine Zusammenarbeit entwickle ich den Workshop weiter und passe die Inhalte gezielt an eure Gruppe an.
-        </li>
-        <li>
-          <strong>Durchführung</strong><br />
-          Im Workshop schaffe ich eine sichere und inklusive Atmosphäre. Ich leite den Prozess strukturiert und bleibe gleichzeitig aufmerksam für das, was in der Gruppe entsteht, sodass ich den Ablauf bei Bedarf flexibel anpassen kann.
-        </li>
-        <li>
-          <strong>Nachbereitung</strong><br />
-          Nach dem Workshop reflektieren wir gemeinsam den Verlauf und die Ergebnisse. 
-          Auf Wunsch besprechen wir mögliche nächste Schritte oder Folgesessions, um den Prozess weiter zu vertiefen und nachhaltige Veränderung zu unterstützen.
-        </li>
-      </ol>
+  <!-- Feedback -->
+  <section id="feedback" class="py-12 bg-white">
+    <div class="w-full px-6"><div class="max-w-6xl mx-auto">
+      <div class="text-center mb-8"><h3 class="blueFont font-[Cambria]">Rückmeldungen von Teilnehmenden & Veranstaltenden</h3></div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <blockquote class="bg-gray-50 p-8 rounded-lg shadow-sm flex flex-col">
+          <div class="space-y-4 text-gray-600 text-base leading-relaxed text-center">
+            <p>„Während unserer CMM-Klausurtagung hat Ariane einen sehr interessanten und inspirierenden Vortrag über Neurodiversität und Stress gehalten: Exploring Our Minds – across Neurodiversity and Stress.</p>
+            <p>Als Team haben wir besser verstanden, was Neurodiversität bedeutet und wie unterschiedlich Menschen denken und arbeiten können. Uns sind dadurch die verschiedenen Stärken und Bedürfnisse in unseren Teams bewusster geworden. Außerdem haben wir mehr darüber erfahren, wie sich Stress auf Körper und Psyche auswirkt. Der Vortrag hat uns geholfen, die Anzeichen von Stress zu erkennen und zu verstehen, wie wir damit besser umgehen können.</p>
+            <p>Zu beiden Themen hat Ariane uns praktische Methoden und Anregungen mitgegeben, die wir im Arbeitsalltag und im Umgang mit uns selbst und miteinander nutzen können. Wir schätzten vor allem Arianes offenen und praktischen Ansatz. Sie hat ihre eigenen Erfahrungen getilt, wodurch sich der Vortrag authentisch und nahbar angefühlt hat. Der Vortrag hat uns neue Erkenntnisse gebracht und vor allem gute Gespräche angestoßen, die wir als Team weiterführen können.“</p>
+            <p class="text-sm text-gray-400 mt-1">(Ursprünglich auf Englisch)</p>
+          </div>
+          <footer class="mt-6 pt-5 border-t border-gray-300 text-sm text-gray-500 font-medium text-center">Feedback der Veranstalter, Session zu Neurodiversität & Stress</footer>
+        </blockquote>
+        <div class="flex flex-col gap-6">
+          <blockquote class="bg-gray-50 p-6 rounded-lg shadow-sm">
+            <p class="text-gray-600 text-base leading-relaxed text-center">„Mir hat der Vortrag sehr gut gefallen. Der erste Teil über Neurodiversität hat mich wirklich umgehauen.“</p>
+            <p class="text-sm text-gray-400 mt-1 text-center">(Ursprünglich auf Englisch)</p>
+            <footer class="mt-5 pt-4 border-t border-gray-300 text-sm text-gray-500 font-medium text-center">Feedback einer teilnehmenden Person, Neurodiversität & Stress (ursprünglich auf Englisch)</footer>
+          </blockquote>
+          <blockquote class="bg-gray-50 p-6 rounded-lg shadow-sm">
+            <p class="text-gray-600 text-base leading-relaxed text-center">„Besonders interessant fand ich die Erkenntnis, wie unterschiedlich Menschen denken können, vor allem in der Art, wie sie denken.“</p>
+            <p class="text-sm text-gray-400 mt-1 text-center">(Ursprünglich auf Englisch)</p>
+            <footer class="mt-5 pt-4 border-t border-gray-300 text-sm text-gray-500 font-medium text-center">Feedback einer teilnehmenden Person, Neurodiversität & Stress (ursprünglich auf Englisch)</footer>
+          </blockquote>
+          <blockquote class="bg-gray-50 p-6 rounded-lg shadow-sm">
+            <p class="text-gray-600 text-base leading-relaxed text-center">„Es hilft dir, deine Gedanken zu ordnen, deine Herausforderungen ernst zu nehmen und kleine, praktische Wege zu finden, um etwas zu verändern.“</p>
+            <p class="text-sm text-gray-400 mt-1 text-center">(Ursprünglich auf Englisch)</p>
+            <footer class="mt-5 pt-4 border-t border-gray-300 text-sm text-gray-500 font-medium text-center">Feedback einer teilnehmenden Person, Session zu persönlicher Effektivität (ursprünglich auf Englisch)</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- Planning -->
+  <section id="planning" class="py-12 bg-gray-50">
+    <div class="container">
+      <div class="text-center mb-8"><h3 class="blueFont font-[Cambria]">So planen wir eine Session</h3></div>
+      <div class="max-w-3xl mx-auto prose prose-lg">
+        <p>Jede Session wird auf eure Zielgruppe und eure Ziele abgestimmt. So sieht die Zusammenarbeit meistens aus:</p>
+        <ol class="list-decimal ml-6 space-y-4 green-numbers">
+          <li><strong>Erstes Gespräch</strong><br />Wir besprechen eure Zielgruppe, Ziele und Themen und überlegen, welches Format am besten passt.</li>
+          <li><strong>Angebot & Vorbereitung</strong><br />Ich erstelle einen passenden Vorschlag mit einer Preiseinschätzung. Sobald wir uns darauf geeinigt haben, entwickle ich die Inhalte für eure Gruppe.</li>
+          <li><strong>Durchführung & Nachbereitung</strong><br />Ich halte den Vortrag oder leite den Workshop. Anschließend können wir bei Bedarf Rückmeldungen und mögliche weitere Schritte besprechen.</li>
+        </ol>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="py-12 bg-white">
-  <div class="container">
-    <div class="max-w-4xl mx-auto prose prose-lg prose-p:my-3 text-center">
-      
-      <h3 class="blueFont text-center">Preise</h3>
-
-      <p>
-        Die Preise richten sich nach Format, Umfang und Gruppengröße.
-        Meldet euch gern, um eure Bedürfnisse zu besprechen und ein individuelles Angebot zu erhalten.
-      </p>
-
+  <!-- Pricing -->
+  <section id="pricing" class="py-12 bg-white">
+    <div class="container"><div class="max-w-4xl mx-auto text-center">
+      <h3 class="blueFont mb-5">Preise</h3>
+      <div class="text-lg leading-relaxed space-y-2">
+        <p>Die Preise hängen vom Format, der Dauer und dem Umfang der Session ab.</p>
+        <p>Ihr plant einen Vortrag oder Workshop? Meldet euch gern, damit wir eure Ideen besprechen und ich euch ein passendes Angebot machen kann.</p>
+      </div>
       <div class="flex flex-wrap justify-center gap-4 mt-6">
-        <a 
-          href="/contact" 
-          class="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-white bg-[#193472] rounded-md shadow-sm hover:bg-[#142a5e] focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
-        >
-          Kontakt aufnehmen
-        </a>
+        <a href="/de/contact" class="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-white bg-[#193472] rounded-md shadow-sm hover:bg-[#142a5e] focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2">Kontakt aufnehmen</a>
       </div>
-
-    </div>
-  </div>
-</section>
-
+    </div></div>
+  </section>
 </BaseLayout>
